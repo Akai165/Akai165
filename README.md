@@ -10,7 +10,7 @@
 ### 🍵 (About Me)
 * 🐛 **Hobby:** MTG, Computers, Mechanical Keyboards, Gaming
 * 🧠 **Learning:** Computer Vision, Statistic, Python, Pipelines
-* 🎯 **2026 Goals:** Calculus ✅​, Coding Lab 2 ​✅, Coding Paradigms ✅, Statistics ⌛
+* 🎯 **2026 Goals:** Calculus ✅​, OR
 ---
 
 <p align="center">
